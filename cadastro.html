@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<head>
+</head>
+<body>
+    <h1>Cadastro de Usuário</h1>
+    <fieldset>
+        <legend>Informações Pessoais</legend>
+        <form>
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" required><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone" name="telefone" required><br><br>
+
+            <label for="data de nascimento">Data de Nascimento:</label>
+            <input type="date" id="data de nascimento" name="data_de_nascimento" required><br><br>
+
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha" name="senha" required><br><br>
+
+            <label for="estado">Estado:</label>
+            <select id="estado" name="estado" required>
+                <option value="">Selecione</option>
+                <option value="Sao Paulo">Sao Paulo</option>
+                <option value="Rio de Janeiro">Rio de Janeiro</option>
+                <option value="Minas Gerais">Minas Gerais</option>
+                <option value="Espirito Santo">Espirito Santo</option>
+                <option value="Bahia">Bahia</option>
+            </select><br><br>
+
+            <label for="cidade">Cidade:</label>
+            <select id="cidade" name="cidade" required>
+                <option value="">Selecione</option>
+                <option value="vicosa">Vicosa</option>
+                <option value="belo vale">Belo Vale</option>
+                <option value="madureira">Madureira</option>
+                <option value="vitoria">Vitoria</option>
+                <option value="Salvador">Salvador</option>
+            </select><br><br>
+            
+            <label for="Genero">Gênero:</label><br>
+
+             <label>
+                <input type="radio" name="genero" value="masculino">
+                Masculino
+            </label><br>
+
+            <label>
+                <input type="radio" name="genero" value="feminino">
+                Feminino
+            </label><br>
+
+            <label>
+                 <input type="radio" name="genero" value="nao_informar">
+                Prefiro não informar
+            </label><br></br>
+
+            <label for="Apresentação">Apresentação:</label><br>
+            <textarea id="apresentacao" name="apresentacao" rows="4" cols="40"></textarea><br><br>
+
+            <label for="Area de Interesse">Área de Interesse:</label><br>
+            <input type="checkbox" id="interesse1" name="interesses[]" value="programacao">
+            <label for="interesse1">Programacao</label><br>
+            <input type="checkbox" id="interesse2" name="interesses[]" value="redes">
+            <label for="interesse2">Redes</label><br>
+            <input type="checkbox" id="interesse3" name="interesses[]" value="design">
+            <label for="interesse3">Design</label><br>
+            <input type="checkbox" id="interesse4" name="interesses[]" value="banco de dados">
+            <label for="interesse4">Banco de Dados</label><br>
+            <input type="checkbox" id="interesse5" name="interesses[]" value="inteligencia artificial">
+            <label for="interesse5">Inteligência Artificial</label><br>
+
+            <p><label for="arquivo">Arquivo:</label>
+            <input type="file" id="arquivo" name="arquivo"><br><br></p>
+
+            <input type="submit" value="Cadastrar">
+            <input type="reset" value="Limpar">
+            <a href="http://localhost/PrimeiroSite/index.html">
+                Voltar para pagina inicial
+            </a>
+        </form>
+    </fieldset>  
+</body>
+</html>
